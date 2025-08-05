@@ -1,0 +1,23 @@
+body {
+  font-family: sans-serif;
+  background-color: #FF7F50;
+  text-align: center;
+  padding: 2em;
+}
+
+.container {
+  background-color: #40E0D0;
+  padding: 2em;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+table {
+  margin: 1em auto;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #000000;
+  padding: 0.5em 1em;
+}
